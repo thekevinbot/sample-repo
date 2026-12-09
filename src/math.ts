@@ -14,3 +14,5 @@ export const clamp = (n: number, min: number, max: number): number =>
   Math.min(Math.max(n, min), max);
 
 export const power = (a: number, b: number): number => a ** b;
+
+export const modulo = (a: number, b: number): number => a % b;
