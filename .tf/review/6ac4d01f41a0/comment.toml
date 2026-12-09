@@ -1,0 +1,6 @@
+level = 2
+source = "issue #12"
+created = "2026-12-09T03:23:24Z"
+comment = """
+modulo(a, b) now gives the remainder with the sign of the first number, the way JavaScript's % does: modulo(-7, 3) is -1, not 2. The issue didn't say which kind of modulo it wanted, and this is the simplest one and matches how isEven and isOdd already use %. It's flagged because some people expect modulo to always come out positive for a positive divisor. If you want that, say so and it becomes ((a % b) + b) % b.
+"""

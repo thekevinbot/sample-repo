@@ -12,3 +12,10 @@ export const isOdd = (n: number): boolean => Math.abs(n % 2) === 1;
 
 export const clamp = (n: number, min: number, max: number): number =>
   Math.min(Math.max(n, min), max);
+
+export const power = (a: number, b: number): number => a ** b;
+
+export const modulo = (a: number, b: number): number => a % b;
+
+export const average = (xs: number[]): number =>
+  xs.reduce((sum, x) => sum + x, 0) / xs.length;
