@@ -1,0 +1,6 @@
+level = 2
+source = "issue #12"
+created = "2026-12-09T03:23:29Z"
+comment = """
+average of an empty list now returns NaN instead of throwing an error or returning 0. The issue didn't say what an empty list should give, and NaN is what dividing a sum of nothing by zero items naturally gives, so no special case was needed. It's flagged because NaN quietly spreads through later sums. Check whether you'd rather it throw, or return 0.
+"""
