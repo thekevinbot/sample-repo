@@ -9,3 +9,6 @@ export const negate = (a: number): number => -a;
 export const isEven = (n: number): boolean => n % 2 === 0;
 
 export const isOdd = (n: number): boolean => Math.abs(n % 2) === 1;
+
+export const clamp = (n: number, min: number, max: number): number =>
+  Math.min(Math.max(n, min), max);
