@@ -19,3 +19,5 @@ export const modulo = (a: number, b: number): number => a % b;
 
 export const average = (xs: number[]): number =>
   xs.reduce((sum, x) => sum + x, 0) / xs.length;
+
+export const square = (n: number): number => n * n;
