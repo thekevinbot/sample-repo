@@ -27,3 +27,5 @@ export const cube = (n: number): number => n ** 3;
 export const halve = (n: number): number => n / 2;
 
 export const double = (n: number): number => n * 2;
+
+export const triple = (n: number): number => n * 3;
