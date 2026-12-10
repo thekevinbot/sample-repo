@@ -21,3 +21,5 @@ export const average = (xs: number[]): number =>
   xs.reduce((sum, x) => sum + x, 0) / xs.length;
 
 export const square = (n: number): number => n * n;
+
+export const cube = (n: number): number => n * n * n;
